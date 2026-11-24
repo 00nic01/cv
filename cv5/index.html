@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigace se třemi odkazy -->
+    <nav>
+        <ul>
+            <li><a href="#sekce1">První sekce</a></li>
+            <li><a href="#sekce2">Druhá sekce</a></li>
+            <li><a href="#kontakt">Kontakt</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hlavní nadpis a krátký odstavec -->
+    <h1>Vítejte na mé stránce</h1>
+    <p id="ruzova">Tohle je jednoduchý a přehledný úvodní odstavec.</p>
+
+    <!-- Hlavní část stránky -->
+    <main>
+        <!-- První sekce -->
+        <section id="sekce1" class="box">
+            <h2>První sekce</h2>
+            <p>Popis první sekce a informací o ní.</p>
+            <form>
+                <label>Jméno: <input type="text" name="jmeno"></label><br><br>
+                <label>E-mail (povinné): <input type="email" name="email" required></label><br><br>
+                <button type="submit">Odeslat 1</button>
+            </form>
+        </section>
+
+        <!-- Druhá sekce -->
+        <section id="sekce2" class="box">
+            <h2>Druhá sekce</h2>
+            <p>Popis druhé sekce a dalších podrobností.</p>
+            <form>
+                <label>Předmět: <input type="text" name="predmet"></label><br><br>
+                <label>Zpráva (povinné): <input type="text" name="zprava" required></label><br><br>
+                <button type="submit">Odeslat 2</button>
+            </form>
+        </section>
+    </main>
+
+    <!-- Zápatí -->
+    <footer id="kontakt">
+        <p>&copy; 2026 Moje stránka. Všechna práva vyhrazena.</p>
+    </footer>
+
+</body>
+</html>

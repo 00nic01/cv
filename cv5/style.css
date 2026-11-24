@@ -1,0 +1,64 @@
+* {
+    box-sizing: border-box;
+    width: 300px;
+}
+
+body {
+    font-family: sans-serif;
+    color:#130fe4;
+    background-color: #ff0000;
+    margin: 0;
+}
+
+h1 {
+    color:#d9ff00;
+    border: 1px solid #00ff00;
+    padding: 20px;
+    margin: 15px;
+}
+
+h1, h2 {
+    font-family: "Gill Sans", cursive;
+}
+
+p {
+    font-size: 20px;
+}
+
+.box {
+    border: 2px solid #000000;
+    padding: 20px;
+    margin: 15px;
+    width: 200px;
+}
+
+#ruzova {
+    background-color: #FFC0CB;
+}
+
+section.box {
+    border: 3px solid #0400ff;
+}
+
+h2, button {
+    color:#fffb00;
+}
+
+main p {
+    height: 30px;
+}
+
+main > section {
+    margin: 50px !important;   
+}
+
+input[required] {
+    border: 3px solid #000000;
+}
+
+nav {
+    display: inline-block;
+    padding: 20px;
+    margin: 50px;
+    border: 2px solid #0400ff;
+}
