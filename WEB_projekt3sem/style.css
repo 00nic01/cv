@@ -744,6 +744,45 @@ main p {
     line-height: 1.7;
 }
 
+/* VYHLEDÁVÁNÍ AKTUALIT */
+
+.news-search-section {
+    background-color: #f5f2e9;
+    padding: 35px 5% 10px;
+}
+
+.news-search-container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.news-search-container label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.news-search-container input {
+    width: 100%;
+    max-width: 500px;
+    padding: 13px;
+    border: 1px solid #b7c1b4;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+.news-search-container input:focus {
+    outline: 2px solid #26382c;
+    outline-offset: 1px;
+}
+
+.news-empty {
+    display: none;
+    text-align: center;
+    padding: 30px;
+    color: #555;
+}
+
 
 
 /* ========================================
@@ -826,4 +865,10 @@ main p {
 
 .interest-form button:hover {
     background-color: #405b47;
+}
+
+#formMessage {
+    margin-top: 15px;
+    font-weight: 600;
+    line-height: 1.5;
 }
