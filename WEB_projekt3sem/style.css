@@ -90,101 +90,20 @@
     background-color: #222222;
 }
 
-
-/* AKTIVNI STRANKA */
-
-.navigation a.active {
-    font-weight: bold;
-}
-
-
 /* =================================
-   HAMBURGER MENU
+   BODY
 ================================= */
-
-.menu-toggle {
-    display: none;
-
-    flex-direction: column;
-    gap: 5px;
-
-    background: none;
-    border: none;
-
-    cursor: pointer;
-}
-
-.menu-toggle span {
-    width: 27px;
-    height: 3px;
-
-    background-color: #222222;
-    border-radius: 3px;
-}
-
-
-/* =================================
-   MOBILNI ZOBRAZENI
-================================= */
-
-@media (max-width: 768px) {
-
-    .site-header {
-        padding: 12px 5%;
-    }
-
-    .logo img {
-        height: 50px;
-    }
-
-    .menu-toggle {
-        display: flex;
-    }
-
-    .navigation {
-        display: none;
-
-        position: absolute;
-        top: 100%;
-        left: 0;
-
-        width: 100%;
-
-        background-color: #f5f2e9;
-
-        padding: 15px 5%;
-    }
-
-    .navigation.active {
-        display: block;
-    }
-
-    .navigation ul {
-        flex-direction: column;
-        align-items: stretch;
-
-        gap: 5px;
-    }
-
-    .navigation a {
-        text-align: center;
-    }
-
-    .footer-content {
-        flex-direction: column;
-        gap: 30px;
-    }
-
-}
 
 body {
     background-color: #f5f2e9;
     color: #222222;
     font-family: Arial, sans-serif;
-    margin: 0;
 }
 
-/* PATIČKA */
+/* =================================
+   FOOTER
+================================= */
+
 .site-footer {
     background-color: #26382c;
     color: #ffffff;
@@ -353,8 +272,6 @@ main p {
 
 .about-list ul {
     list-style: none;
-    padding: 0;
-    margin: 0;
 }
 
 .about-list li {
@@ -444,150 +361,6 @@ main p {
 }
 
 
-/* RESPONZIVITA */
-
-@media (max-width: 1000px) {
-    .groups-container {
-        grid-template-columns: repeat(2, 1fr);
-    }
-}
-
-@media (max-width: 768px) {
-    .groups-container {
-        grid-template-columns: 1fr;
-        gap: 40px;
-    }
-
-    .group-item img {
-        height: 250px;
-    }
-}
-
-
-
-/* Mobilní telefony */
-
-@media (max-width: 768px) {
-
-    .hero {
-        min-height: 500px;
-        padding-top: 100px;
-    }
-
-    .hero-content h1 {
-        font-size: 34px;
-    }
-
-    .hero-content p {
-        font-size: 18px;
-    }
-
-    .about-section {
-        padding: 60px 6%;
-    }
-
-    .about-container {
-        grid-template-columns: 1fr;
-        gap: 35px;
-    }
-
-    .about-text p {
-        text-align: left;
-        font-size: 16px;
-    }
-
-    .about-list {
-        padding: 30px;
-    }
-
-    .groups-section {
-        padding: 60px 6%;
-    }
-
-    .section-heading h2 {
-        font-size: 30px;
-    }
-
-    .groups-container {
-        grid-template-columns: 1fr;
-        gap: 25px;
-    }
-
-    .group-card img {
-        height: 250px;
-    }
-
-    /*O SKAUTINGU*/
-
-    .scouting-section {
-        padding: 50px 6%;
-    }
-
-    .scouting-container,
-    .scouting-container-reverse {
-        grid-template-columns: 1fr;
-        gap: 30px;
-    }
-
-    .scouting-text p {
-        text-align: left;
-        font-size: 16px;
-    }
-
-    .scouting-image img {
-        height: 280px;
-    }
-
-      /*KONTAKTY*/
-
-    .contact-section {
-        padding: 60px 6%;
-        min-height: 350px;
-    }
-
-    .contact-container h2 {
-        font-size: 26px;
-    }
-
-    .contact-container p {
-        font-size: 16px;
-    }
-
-    /*AKTUALITY*/
-
-    .news-section {
-        padding: 50px 6%;
-    }
-
-    .news-container {
-        grid-template-columns: 1fr;
-        gap: 30px;
-    }
-
-    .news-item img {
-        height: 230px;
-    }
-
-    /*ZAJEMCI*/
-
-    .interest-section {
-        padding: 50px 6%;
-    }
-
-    .interest-container {
-        grid-template-columns: 1fr;
-        gap: 40px;
-    }
-
-    .interest-text p {
-        text-align: left;
-        font-size: 16px;
-    }
-
-    .interest-form {
-        padding: 25px;
-    }
-}
 
 
 /* ========================================
@@ -871,4 +644,201 @@ main p {
     margin-top: 15px;
     font-weight: 600;
     line-height: 1.5;
+}
+
+
+/* =================================
+   MOBILNI ZOBRAZENI
+================================= */
+
+@media (max-width: 768px) {
+
+    .site-header {
+        padding: 12px 5%;
+    }
+
+    .logo img {
+        height: 50px;
+    }
+
+    .menu-toggle {
+        display: flex;
+    }
+
+    .navigation {
+        display: none;
+
+        position: absolute;
+        top: 100%;
+        left: 0;
+
+        width: 100%;
+
+        background-color: #f5f2e9;
+
+        padding: 15px 5%;
+    }
+
+    .navigation.active {
+        display: block;
+    }
+
+    .navigation ul {
+        flex-direction: column;
+        align-items: stretch;
+
+        gap: 5px;
+    }
+
+    .navigation a {
+        text-align: center;
+    }
+
+    .footer-content {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .hero {
+        min-height: 500px;
+        padding-top: 100px;
+    }
+
+    .hero-content h1 {
+        font-size: 34px;
+    }
+
+    .hero-content p {
+        font-size: 18px;
+    }
+
+    .about-section {
+        padding: 60px 6%;
+    }
+
+    .about-container {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .about-text p {
+        text-align: left;
+        font-size: 16px;
+    }
+
+    .about-list {
+        padding: 30px;
+    }
+
+    .groups-section {
+        padding: 60px 6%;
+    }
+
+    .section-heading h2 {
+        font-size: 30px;
+    }
+
+    .groups-container {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .group-item img {
+        height: 250px;
+    }
+
+    /*O SKAUTINGU*/
+
+    .scouting-section {
+        padding: 50px 6%;
+    }
+
+    .scouting-container,
+    .scouting-container-reverse {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .scouting-text p {
+        text-align: left;
+        font-size: 16px;
+    }
+
+    .scouting-image img {
+        height: 280px;
+    }
+
+      /*KONTAKTY*/
+
+    .contact-section {
+        padding: 60px 6%;
+        min-height: 350px;
+    }
+
+    .contact-container h2 {
+        font-size: 26px;
+    }
+
+    .contact-container p {
+        font-size: 16px;
+    }
+
+    /*AKTUALITY*/
+
+    .news-section {
+        padding: 50px 6%;
+    }
+
+    .news-container {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .news-item img {
+        height: 230px;
+    }
+
+    /*ZAJEMCI*/
+
+    .interest-section {
+        padding: 50px 6%;
+    }
+
+    .interest-container {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .interest-text p {
+        text-align: left;
+        font-size: 16px;
+    }
+
+    .interest-form {
+        padding: 25px;
+    }
+}
+
+/* =================================
+   HAMBURGER MENU
+================================= */
+
+.menu-toggle {
+    display: none;
+
+    flex-direction: column;
+    gap: 5px;
+
+    background: none;
+    border: none;
+
+    cursor: pointer;
+}
+
+.menu-toggle span {
+    width: 27px;
+    height: 3px;
+
+    background-color: #222222;
+    border-radius: 3px;
 }
